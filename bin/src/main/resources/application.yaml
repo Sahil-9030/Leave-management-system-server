@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: management
+  datasource:
+    url: jdbc:mysql://localhost:3306/leavemanagement
+    username: root
+    password: Sahil@7067
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8080
